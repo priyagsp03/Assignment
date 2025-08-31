@@ -153,6 +153,7 @@ function Product() {
             src="https://res.cloudinary.com/dl8s05geg/image/upload/v1756571404/5_xkco2y.png"
             alt="certificate2"
           />
+
           <img
             className="pro-certificate"
             src="https://res.cloudinary.com/dl8s05geg/image/upload/v1756571435/6_u9jyqf.jpg"
@@ -345,7 +346,7 @@ function Product() {
             <p>Jun 9 - Jun 13 to</p>
           </div>
         </div>
-        <hr />
+        <hr className="line1" />
         <p>AFTER PAY</p>
         <p className="c-mar">
           or 4 interest-free payments of $13.97 with
@@ -356,7 +357,7 @@ function Product() {
           />
           <span className="arter">Afterpay</span>
         </p>
-        <hr />
+        <hr className="line1" />
         <p>UMF™ SCALE</p>
         <div className="umf">
           <span className="clr1">UMF™ 10+</span>

@@ -428,10 +428,22 @@
   align-items: center;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 576px) {
   .product {
     flex-direction: column;
     gap: 20px;
+  }
+  .product-right {
+    width: 100%;
+  }
+  .product-opt {
+    width: 80%;
+  }
+  .product-info {
+    width: 80%;
+  }
+  .delivery {
+    width: 80%;
   }
 
   .product-image {
@@ -440,23 +452,65 @@
   .pro-part1 {
     display: none;
   }
-  .product-opt {
-    display: flex;
-    justify-content: space-between;
-  }
-  .h-pro {
-    display: flex;
 
-    align-items: center;
-    gap: 20px;
+  .img-row {
+    display: flex;
+    flex-wrap: wrap;
   }
   .image-pro {
     display: flex;
-    width: 600px;
-    flex: 1;
+    flex-wrap: wrap;
   }
-  .c-row{
-    display:flex;
-    flex-direction:row;
+  .c-row {
+    width: 80%;
+  }
+  .pro-pay {
+    width: 80%;
+  }
+  .drop-box2 {
+    width: 60%;
+  }
+  .drop-box {
+    width: 60%;
+  }
+  .dropdown-msg {
+    width: 90%;
+  }
+  .select {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+  .add-cart {
+    width: 200px;
+  }
+  .beauty {
+    width: 85%;
+  }
+  .b-align {
+    width: 40px;
+    height: 60px;
+  }
+  .add-btn {
+    width: 200px;
+    margin-left: 10px;
+  }
+  .ten {
+    padding-left: 10px;
+  }
+  .umf {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 80%;
+  }
+  .line {
+    width: 80%;
+  }
+  .line1{
+    width:80%;
+  }
+  .bot {
+    width: 80%;
   }
 }
